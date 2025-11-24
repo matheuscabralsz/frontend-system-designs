@@ -1,0 +1,12 @@
+{
+  "name": "ssg-example",
+  "version": "1.0.0",
+  "description": "Simple Static Site Generation example",
+  "scripts": {
+    "build": "node src/build.js",
+    "serve": "npx serve public"
+  },
+  "keywords": ["ssg", "static-site-generation"],
+  "author": "",
+  "license": "MIT"
+}

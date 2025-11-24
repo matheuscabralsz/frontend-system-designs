@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Static Site Generation Example</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem;
+      line-height: 1.6;
+    }
+    header { border-bottom: 2px solid #333; margin-bottom: 2rem; }
+    h1 { margin: 0; }
+    .meta { color: #666; font-size: 0.9rem; }
+    nav { margin: 1rem 0; }
+    nav a { margin-right: 1rem; }
+    footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #ddd; color: #666; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Static Site Generation Example</h1><p class="meta">Published: 2025-11-24</p><div><p>This is a simple static site generator that pre-builds HTML pages at build time.</p><h2>How It Works</h2><p>The build script reads JSON files from the content directory and generates static HTML pages. All pages are created during the build process, making them incredibly fast to serve.</p><h2>Benefits of SSG</h2></div><ul><li>Lightning-fast page loads - HTML is pre-rendered</li><li>SEO friendly - search engines can easily crawl the content</li><li>Cheap hosting - just serve static files, no server processing needed</li><li>Great for blogs, documentation, and marketing sites</li><li>Content is versioned with your code</li></ul>
+  </main>
+  <footer>
+    <p>Generated with Static Site Generation • Build time: 2025-11-24T04:01:50.663Z</p>
+  </footer>
+</body>
+</html>

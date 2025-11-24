@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Incremental Static Regeneration (ISR)</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem;
+      line-height: 1.6;
+    }
+    header { border-bottom: 2px solid #333; margin-bottom: 2rem; }
+    h1 { margin: 0; }
+    .meta { color: #666; font-size: 0.9rem; }
+    .highlight { background: #fff3cd; padding: 0.5rem; border-left: 3px solid #ffc107; }
+    nav { margin: 1rem 0; }
+    nav a { margin-right: 1rem; }
+    footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #ddd; color: #666; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/products.html">Products</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Incremental Static Regeneration (ISR)</h1><p class="meta">The best of both worlds: speed of static + freshness of dynamic</p><div><p>ISR combines the performance benefits of static generation with the ability to update content without rebuilding the entire site.</p><h2>How ISR Works</h2><p>Pages are statically generated at build time. When a page is older than the revalidation period, the server:</p></div><ul><li>Serves the stale page immediately (fast response)</li><li>Triggers background regeneration of the page</li><li>Next request gets the fresh page</li><li>Only regenerates the specific page, not the entire site</li></ul>
+  </main>
+  <footer>
+    <p><strong>ISR Mode:</strong> This page was generated at <strong>11/24/2025, 1:22:34 AM</strong></p>
+    <p class="highlight">🔄 With ISR, this page can be regenerated without rebuilding the entire site!</p>
+  </footer>
+</body>
+</html>

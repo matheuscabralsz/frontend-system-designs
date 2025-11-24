@@ -1,0 +1,12 @@
+{
+  "title": "Static Site Generation Example",
+  "date": "2025-11-24",
+  "body": "<p>This is a simple static site generator that pre-builds HTML pages at build time.</p><h2>How It Works</h2><p>The build script reads JSON files from the content directory and generates static HTML pages. All pages are created during the build process, making them incredibly fast to serve.</p><h2>Benefits of SSG</h2>",
+  "items": [
+    "Lightning-fast page loads - HTML is pre-rendered",
+    "SEO friendly - search engines can easily crawl the content",
+    "Cheap hosting - just serve static files, no server processing needed",
+    "Great for blogs, documentation, and marketing sites",
+    "Content is versioned with your code"
+  ]
+}

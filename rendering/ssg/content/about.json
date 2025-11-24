@@ -1,0 +1,11 @@
+{
+  "title": "About This Project",
+  "body": "<p>This is a minimal implementation of Static Site Generation (SSG) without any frameworks or complex tooling.</p><h2>What is SSG?</h2><p>Static Site Generation is a rendering strategy where HTML pages are generated at build time rather than at request time. The generated files are then deployed to a CDN or web server.</p><h2>When to Use SSG</h2>",
+  "items": [
+    "Content doesn't change frequently",
+    "Same content for all users",
+    "Performance is critical",
+    "SEO is important",
+    "Simple hosting requirements"
+  ]
+}

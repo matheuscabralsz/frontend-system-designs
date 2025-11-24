@@ -1,0 +1,13 @@
+{
+  "name": "isr-example",
+  "version": "1.0.0",
+  "description": "Simple Incremental Static Regeneration example",
+  "scripts": {
+    "build": "node src/build.js",
+    "start": "node src/server.js",
+    "dev": "npm run build && npm start"
+  },
+  "keywords": ["isr", "incremental-static-regeneration"],
+  "author": "",
+  "license": "MIT"
+}

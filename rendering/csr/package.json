@@ -1,0 +1,13 @@
+{
+  "name": "csr-example",
+  "version": "1.0.0",
+  "description": "Simple Client-Side Rendering example",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "keywords": ["csr", "client-side-rendering", "spa"],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSR Example</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <!--
+    This is the key to CSR: minimal HTML shell
+    Search engines see almost nothing here!
+  -->
+  <div id="root">
+    <!-- Loading indicator shown until JS loads -->
+    <div class="loading">
+      <div class="spinner"></div>
+      <p>Loading application...</p>
+      <small>JavaScript is downloading and executing</small>
+    </div>
+  </div>
+
+  <!-- Application JavaScript -->
+  <script src="/app.js"></script>
+</body>
+</html>

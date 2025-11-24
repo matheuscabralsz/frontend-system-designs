@@ -1,0 +1,13 @@
+{
+  "name": "ssr-example",
+  "version": "1.0.0",
+  "description": "Simple Server-Side Rendering example",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "keywords": ["ssr", "server-side-rendering"],
+  "author": "",
+  "license": "MIT"
+}

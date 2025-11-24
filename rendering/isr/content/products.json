@@ -1,0 +1,13 @@
+{
+  "title": "Product Catalog",
+  "description": "Perfect use case for ISR - product pages that update occasionally",
+  "body": "<h2>Why ISR for E-commerce?</h2><p>Product pages are ideal for ISR because:</p>",
+  "items": [
+    "Products don't change every second (unlike user dashboards)",
+    "Static pages load instantly (great for SEO and user experience)",
+    "Price/inventory updates happen periodically",
+    "No need to rebuild 10,000 product pages when one changes",
+    "Scales better than pure SSR"
+  ],
+  "price": "99.99"
+}

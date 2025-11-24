@@ -1,0 +1,11 @@
+{
+  "title": "Incremental Static Regeneration (ISR)",
+  "description": "The best of both worlds: speed of static + freshness of dynamic",
+  "body": "<p>ISR combines the performance benefits of static generation with the ability to update content without rebuilding the entire site.</p><h2>How ISR Works</h2><p>Pages are statically generated at build time. When a page is older than the revalidation period, the server:</p>",
+  "items": [
+    "Serves the stale page immediately (fast response)",
+    "Triggers background regeneration of the page",
+    "Next request gets the fresh page",
+    "Only regenerates the specific page, not the entire site"
+  ]
+}
